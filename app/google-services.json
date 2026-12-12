@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378969319232",
+    "project_id": "tripplan-73fae",
+    "storage_bucket": "tripplan-73fae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378969319232:android:e0934d182346370a727ca5",
+        "android_client_info": {
+          "package_name": "com.example.tripplan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFFaJNs7mJNDnUU3kByH1wK-BgcTw9cWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
